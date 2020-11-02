@@ -2,7 +2,7 @@ Welcome to the ISO20022-MetadataHub wiki!
 
 I've been publishing the ISO 20022 eRepository into the Ab Initio Metadata>Hub since V3.3 (when the M>Hub actually worked and had a purpose), now with V4.x things have taken 2 steps back in the visualisation.
 
-What you get is these series of Import feeds is the eRepository content expanded so you can have a head start for the global migration to ISO 20022.
+What you get is a series of Import feeds is the eRepository content expanded so you can have a head start for the global migration to ISO 20022.
 
 You have the Business Dictionary fully populated.
 
